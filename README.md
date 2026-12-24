@@ -1,3 +1,4 @@
+
 # Souq Flutter starter
 
 This starter includes the initial Souq app foundation:
@@ -48,3 +49,5 @@ flutter run
 - The seller option is only a starter role field. A production app must add seller onboarding, admin approval, and strict Firestore security rules.
 - The category cards are UI placeholders. Store discovery, product catalogs, carts, checkout, payments, delivery tracking, seller dashboards, and admin tools are not implemented yet.
 - Do not deploy with permissive Firestore rules. Enforce role-based access and ownership checks in security rules and, for sensitive operations, trusted backend code.
+
+# Souq-App

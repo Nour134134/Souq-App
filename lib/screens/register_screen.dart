@@ -21,7 +21,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
   final _auth = AuthService();
 
-  String _role = 'customer';
+
   bool _loading = false;
   bool _hidePassword = true;
 
@@ -46,7 +46,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
         phone: _phone.text,
         email: _email.text,
         password: _password.text,
-        role: _role,
+        role: 'customer',
       );
 
       if (mounted) {
@@ -145,26 +145,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     ),
 
                     const SizedBox(height: 12),
-
-                    DropdownButtonFormField<String>(
-                      initialValue: _role,
-                      decoration: const InputDecoration(
-                        labelText: 'Account type',
-                      ),
-                      items: const [
-                        DropdownMenuItem(
-                          value: 'customer',
-                          child: Text('Customer'),
-                        ),
-                        DropdownMenuItem(
-                          value: 'seller',
-                          child: Text('Seller'),
-                        ),
-                      ],
-                      onChanged: (v) {
-                        setState(() => _role = v ?? 'customer');
-                      },
-                    ),
 
                     const SizedBox(height: 12),
 

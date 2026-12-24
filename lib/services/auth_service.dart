@@ -34,7 +34,11 @@ class AuthService {
 
     // Not awaited: an offline write must not block sign up.
     FirebaseFirestore.instance.collection('users').doc(credential.user!.uid)
-        .set({'name': name.trim(), 'phone': phone.trim()}, SetOptions(merge: true))
+        .set({
+      'name': name.trim(),
+      'phone': phone.trim(),
+      'role': role,
+    }, SetOptions(merge: true))
         .ignore();
 
     return credential;
